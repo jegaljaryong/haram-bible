@@ -8,6 +8,7 @@ a{color:inherit;text-decoration:none}
 header.top{background:var(--navy);color:#fff;padding:34px 0 28px;text-align:center}
 header.top h1{margin:0;font-size:30px;letter-spacing:-.5px}
 header.top p{margin:8px 0 0;color:#cfd6f3;font-size:15px}
+header.top .up{display:inline-block;margin-bottom:10px;color:#cfd6f3;font-size:14px}
 .resume{display:none;margin:18px auto 0;background:var(--gold);color:#2a1d00;font-weight:700;padding:12px 22px;border-radius:999px;font-size:16px}
 .resume.on{display:inline-block}
 nav.parts{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
@@ -25,6 +26,14 @@ ol.eps .n{font-size:13px;color:var(--soft)}
 ol.eps .h{font-size:17px;font-weight:700;margin:1px 0}
 ol.eps .a{font-size:13.5px;color:var(--soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 ol.eps a.read .h::after{content:" ✓";color:var(--gold)}
+p.soon{margin:22px 0 0;padding:16px;border:1px dashed var(--line);border-radius:14px;color:var(--soft);font-size:14.5px;text-align:center}
+ul.books{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
+ul.books a{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+ul.books a:hover{border-color:var(--gold)}
+ul.books img{width:96px;height:144px;object-fit:cover;border-radius:10px;flex:none;background:#ddd}
+ul.books .h{font-size:24px;font-weight:800;color:var(--navy)}
+ul.books .n{font-size:14px;color:var(--soft)}
+ul.books .a{font-size:14.5px;margin-top:4px}
 footer{margin-top:40px;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--soft);font-size:13px;text-align:center}
 /* episode page */
 body.ep{background:#1b1b22}
