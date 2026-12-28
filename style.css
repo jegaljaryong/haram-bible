@@ -34,6 +34,9 @@ ul.books img{width:96px;height:144px;object-fit:cover;border-radius:10px;flex:no
 ul.books .h{font-size:24px;font-weight:800;color:var(--navy)}
 ul.books .n{font-size:14px;color:var(--soft)}
 ul.books .a{font-size:14.5px;margin-top:4px}
+ul.books .ph{width:96px;height:144px;border-radius:10px;flex:none;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px}
+ul.books div.soonbook{display:flex;gap:16px;align-items:center;background:var(--card);border:1px dashed var(--gold);border-radius:18px;padding:14px}
+h3.shelf{margin:30px 0 0;font-size:17px;color:var(--soft)}
 footer{margin-top:40px;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--soft);font-size:13px;text-align:center}
 /* episode page */
 body.ep{background:#1b1b22}
